@@ -1,0 +1,6 @@
+2025-09-07T18:05:55+02:00 - 
+2025-09-07T18:30:48+02:00 - {"error":{"message":"Invalid OAuth access token - Cannot parse access token","type":"OAuthException","code":190,"fbtrace_id":"A7ESXZKs-O4zMZ2Ib0-yCuI"}}
+2025-09-07T18:32:54+02:00 - {"error":{"message":"Invalid OAuth access token - Cannot parse access token","type":"OAuthException","code":190,"fbtrace_id":"A7BluW3h-ggMVq_vPfeMvI5"}}
+2025-09-07T19:11:24+02:00 - {"error":{"message":"Invalid OAuth access token - Cannot parse access token","type":"OAuthException","code":190,"fbtrace_id":"AHbooCQhhfh1leSYp4yXoQj"}}
+2025-09-07T19:16:54+02:00 - {"messaging_product":"whatsapp","contacts":[{"input":"959420057448","wa_id":"959420057448"}],"messages":[{"id":"wamid.HBgMOTU5NDIwMDU3NDQ4FQIAERgSNTJCODIzRTEwQjE4QjNDNkRGAA=="}]}
+2025-09-07T19:51:05+02:00 - {"error":{"message":"Unsupported post request. Object with ID '756329414234681' does not exist, cannot be loaded due to missing permissions, or does not support this operation. Please read the Graph API documentation at https:\/\/developers.facebook.com\/docs\/graph-api","type":"GraphMethodException","code":100,"error_subcode":33,"fbtrace_id":"A2bvFDqD8KPRQ8yts0Ofudj"}}

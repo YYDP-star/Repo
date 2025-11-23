@@ -1,0 +1,4 @@
+2025-09-08T07:02:09+02:00 - Email failed: Invalid address:  (to): 959420057448
+2025-09-08T07:03:06+02:00 - Email failed: Invalid address:  (to): 959420057448
+2025-09-08T07:05:07+02:00 - Email failed: SMTP Error: Could not authenticate.
+2025-09-08T07:08:02+02:00 - Email failed: SMTP Error: Could not authenticate.
